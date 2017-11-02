@@ -2,7 +2,7 @@ Welcome to the learnToBeAComputerScientist wiki!
 
 I will use this place to post links to articles I have found useful on my CS journey so far:
 
-Blockchain related:
+**Blockchain related:**
 
 Solidity:
  
