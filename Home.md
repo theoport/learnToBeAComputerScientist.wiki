@@ -34,5 +34,13 @@ Bitcoin:
 - Books:
   * "Cryptography Engineering, Design Principles and Practical Applications" [Ferguson, Schneier, Kohno]
 
+**C++**
+
+- Books: 
+  * "Problem Solving with C++" [Savitch]
+  * "Effective C++" [Meyers]
+  * "More Effective C++" [Meyers]
+  * "Effective Modern C++" [Meyers]
+
 
 
