@@ -14,7 +14,7 @@ Ethereum:
 Bitcoin:
 
 - Books:
-* "Mastering Bitcoin" by Andreas Antonopoulos
+  * "Mastering Bitcoin" by Andreas Antonopoulos
 
 
 **Algorithms**
