@@ -4,14 +4,14 @@ I will use this place to post links to articles I have found useful on my CS jou
 
 **Blockchain related:**
 
-Ethereum: 
+_Ethereum: _
 
 - Libraries: https://blog.aragon.one/library-driven-development-in-solidity-2bebcaf88736
 - Events: https://media.consensys.net/technical-introduction-to-events-and-logs-in-ethereum-a074d65dd61e
 - Smart Contract Best Practices: https://consensys.github.io/smart-contract-best-practices/
 - Full Stack Dapp tutorial using Truffle Framework: https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-1-40d2d0d807c2
 
-Bitcoin:
+_Bitcoin:_
 
 - Books:
   * "Mastering Bitcoin" [Antonopoulos]
