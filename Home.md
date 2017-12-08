@@ -4,9 +4,12 @@ I will use this place to post links to articles I have found useful on my CS jou
 
 **Blockchain related:**
 
-Solidity:
- 
+Ethereum: 
+
 - Libraries: https://blog.aragon.one/library-driven-development-in-solidity-2bebcaf88736
+- Events: https://media.consensys.net/technical-introduction-to-events-and-logs-in-ethereum-a074d65dd61e
+- Smart Contract Best Practices: https://consensys.github.io/smart-contract-best-practices/
+- Full Stack Dapp tutorial using Truffle Framework: https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-1-40d2d0d807c2
 
 **Algorithms**
 
@@ -15,3 +18,8 @@ Cool algorithms to implement: https://www.quora.com/Which-are-the-10-algorithms-
 **Databases**
 
 SQL vs NoSQL https://blog.timescale.com/why-sql-beating-nosql-what-this-means-for-future-of-data-time-series-database-348b777b847a
+
+**Machine Learning**
+
+NN http://neuralnetworksanddeeplearning.com/chap1.html
+
