@@ -11,3 +11,7 @@ Solidity:
 **Algorithms**
 
 Cool algorithms to implement: https://www.quora.com/Which-are-the-10-algorithms-every-computer-science-student-must-implement-at-least-once-in-life
+
+**Databases**
+
+SQL vs NoSQL https://blog.timescale.com/why-sql-beating-nosql-what-this-means-for-future-of-data-time-series-database-348b777b847a
