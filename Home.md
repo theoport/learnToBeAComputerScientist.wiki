@@ -11,6 +11,12 @@ Ethereum:
 - Smart Contract Best Practices: https://consensys.github.io/smart-contract-best-practices/
 - Full Stack Dapp tutorial using Truffle Framework: https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-1-40d2d0d807c2
 
+Bitcoin:
+
+- Books:
+* "Mastering Bitcoin" by Andreas Antonopoulos
+
+
 **Algorithms**
 
 Cool algorithms to implement: https://www.quora.com/Which-are-the-10-algorithms-every-computer-science-student-must-implement-at-least-once-in-life
@@ -22,4 +28,8 @@ SQL vs NoSQL https://blog.timescale.com/why-sql-beating-nosql-what-this-means-fo
 **Machine Learning**
 
 NN http://neuralnetworksanddeeplearning.com/chap1.html
+
+**Cryptography Engineering**
+
+
 
