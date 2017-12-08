@@ -14,22 +14,25 @@ Ethereum:
 Bitcoin:
 
 - Books:
-  * "Mastering Bitcoin" by Andreas Antonopoulos
+  * "Mastering Bitcoin" [Antonopoulos]
 
 
 **Algorithms**
 
-Cool algorithms to implement: https://www.quora.com/Which-are-the-10-algorithms-every-computer-science-student-must-implement-at-least-once-in-life
+- Cool algorithms to implement: https://www.quora.com/Which-are-the-10-algorithms-every-computer-science-student-must-implement-at-least-once-in-life
 
 **Databases**
 
-SQL vs NoSQL https://blog.timescale.com/why-sql-beating-nosql-what-this-means-for-future-of-data-time-series-database-348b777b847a
+- SQL vs NoSQL https://blog.timescale.com/why-sql-beating-nosql-what-this-means-for-future-of-data-time-series-database-348b777b847a
 
 **Machine Learning**
 
-NN http://neuralnetworksanddeeplearning.com/chap1.html
+- NN http://neuralnetworksanddeeplearning.com/chap1.html
 
 **Cryptography Engineering**
+
+- Books:
+  * "Cryptography Engineering, Design Principles and Practical Applications" [Ferguson, Schneier, Kohno]
 
 
 
