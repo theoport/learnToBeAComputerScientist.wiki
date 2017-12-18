@@ -11,10 +11,13 @@ Write to theodor.port@gmx.de if you want to add to this list or have any questio
 - Events: https://media.consensys.net/technical-introduction-to-events-and-logs-in-ethereum-a074d65dd61e
 - Smart Contract Best Practices: https://consensys.github.io/smart-contract-best-practices/
 - Full Stack Dapp tutorial using Truffle Framework: https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-1-40d2d0d807c2
+- Creating Raw Transactions: https://medium.com/blockchain-musings/how-to-create-raw-transactions-in-ethereum-part-1-1df91abdba7c
 
 ### Bitcoin:
 
 - Lightning Network: https://bitcoinmagazine.com/articles/understanding-the-lightning-network-part-building-a-bidirectional-payment-channel-1464710791/
+- Developer Guide: https://bitcoin.org/en/developer-guide#p2sh-scripts
+- Working with raw transactions: http://www.righto.com/2014/02/bitcoins-hard-way-using-raw-bitcoin.html
 - Books:
   * "Mastering Bitcoin" [Antonopoulos]
 
