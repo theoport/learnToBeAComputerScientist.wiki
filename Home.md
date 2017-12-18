@@ -14,6 +14,7 @@ Write to theodor.port@gmx.de if you want to add to this list or have any questio
 
 ### Bitcoin:
 
+- Lightning Network: https://bitcoinmagazine.com/articles/understanding-the-lightning-network-part-building-a-bidirectional-payment-channel-1464710791/
 - Books:
   * "Mastering Bitcoin" [Antonopoulos]
 
