@@ -42,6 +42,7 @@ Write to theodor.port@gmx.de if you want to add to this list or have any questio
 - Cool Blog: https://www.schneier.com/
 - Books:
   * "Cryptography Engineering, Design Principles and Practical Applications" [Ferguson, Schneier, Kohno]
+  * "Cryptography: An Introduction" [Smart] (more technical)
 
 ## **C++**
 
