@@ -1,12 +1,14 @@
 Welcome to the learnToBeAComputerScientist wiki!
 
 I am slowly adding more and more resources that I have found (very) useful on my journey into code so far.
-Write to theodor.port@gmx.de if you want to add to this list or have any questions in general. As a general advice, digging deep into other people's source code, _learning by doing_ and reading through documentations are probably the most effective ways to progress. 
+Write to theodor.port@gmx.de if you want to add to this list or have any questions in general. As a general advice, digging deep into other people's source code, _learning by doing_ and reading through documentations/white papers are probably the most effective ways to progress. 
 
 ## **Blockchain related:**
 
 ### Ethereum:
 
+- Yellow Paper: https://ethereum.github.io/yellowpaper/paper.pdf 
+- White Paper: https://github.com/ethereum/wiki/wiki/White-Paper
 - Libraries: https://blog.aragon.one/library-driven-development-in-solidity-2bebcaf88736
 - Events: https://media.consensys.net/technical-introduction-to-events-and-logs-in-ethereum-a074d65dd61e
 - Smart Contract Best Practices: https://consensys.github.io/smart-contract-best-practices/
@@ -15,6 +17,7 @@ Write to theodor.port@gmx.de if you want to add to this list or have any questio
 
 ### Bitcoin:
 
+- White Paper: https://bitcoin.org/bitcoin.pdf
 - Lightning Network: https://bitcoinmagazine.com/articles/understanding-the-lightning-network-part-building-a-bidirectional-payment-channel-1464710791/
 - Developer Guide: https://bitcoin.org/en/developer-guide#p2sh-scripts
 - Working with raw transactions: http://www.righto.com/2014/02/bitcoins-hard-way-using-raw-bitcoin.html
