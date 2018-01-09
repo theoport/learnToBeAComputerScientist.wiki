@@ -15,6 +15,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - Full Stack Dapp tutorial using Truffle Framework: https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-1-40d2d0d807c2
 - Creating Raw Transactions: https://medium.com/blockchain-musings/how-to-create-raw-transactions-in-ethereum-part-1-1df91abdba7c
 - The Verifier's dilemma (why can't we simply increase the block size for scalability?) https://eprint.iacr.org/2015/702.pdf
+- TrueBit (Allowing for verified, complex computations given miners with limited computing power) https://people.cs.uchicago.edu/~teutsch/papers/truebit.pdf
 
 ### Bitcoin:
 
