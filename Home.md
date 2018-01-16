@@ -51,7 +51,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 
 - Intro to C++ with examples: https://www.doc.ic.ac.uk/~wjk/C++Intro/index.html
 - Books: 
-  * "Problem Solving with C++" [Savitch]
+  * "Problem Solving with C++" [Savitch] (For beginners)
   * "Effective C++" [Meyers]
   * "More Effective C++" [Meyers]
   * "Effective Modern C++" [Meyers]
