@@ -49,6 +49,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 
 ## **C++**
 
+- Intro to C++ by W.Knottenbelt https://www.doc.ic.ac.uk/~wjk/C++Intro/index.html
 - Books: 
   * "Problem Solving with C++" [Savitch]
   * "Effective C++" [Meyers]
