@@ -1,6 +1,6 @@
 Welcome to the learnToBeAComputerScientist wiki!
 
-I am slowly resources that I have found useful on my journey into code so far.
+I am slowly adding resources that I have found useful on my journey into code so far.
 Write to theodor.port@gmx.de to add to the list or if you have any questions. As a general advice, digging deep into other people's source code, _learning by doing_ and reading through documentations/white papers are probably the most effective ways to progress. 
 
 ## **Blockchain related:**
