@@ -58,5 +58,9 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
   * "More Effective C++" [Meyers]
   * "Effective Modern C++" [Meyers]
 
+## **General**
+
+- The Halting Problem (why can't we check whether a program will run forever before executing it?) http://www.cgl.uwaterloo.ca/csk/halt/
+
 
 
