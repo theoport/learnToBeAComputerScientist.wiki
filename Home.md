@@ -12,7 +12,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - Libraries: https://blog.aragon.one/library-driven-development-in-solidity-2bebcaf88736
 - Events: https://media.consensys.net/technical-introduction-to-events-and-logs-in-ethereum-a074d65dd61e
 - Smart Contract Best Practices: https://consensys.github.io/smart-contract-best-practices/
-- Understanding the Ethereum trie (data structure similar to radix tree) https://easythereentropy.wordpress.com/2014/06/04/understanding-the-ethereum-trie/
+- Understanding the Ethereum trie (data structure similar to radix tree, used to store transactions, state, receipts) https://easythereentropy.wordpress.com/2014/06/04/understanding-the-ethereum-trie/
 - Full Stack Dapp tutorial using Truffle Framework: https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-1-40d2d0d807c2
 - Creating Raw Transactions: https://medium.com/blockchain-musings/how-to-create-raw-transactions-in-ethereum-part-1-1df91abdba7c
 - The Verifier's dilemma (why can't we simply increase the block size for scalability?) https://eprint.iacr.org/2015/702.pdf
