@@ -59,13 +59,17 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
   * "More Effective C++" [Meyers]
   * "Effective Modern C++" [Meyers]
 
-## **JavaScript**:
+## **JavaScript**
  
   * Closures http://javascriptissexy.com/understand-javascript-closures-with-ease/
 
 ## **General**
 
 - The Halting Problem (why can't we check whether a program will run forever before executing it?) http://www.cgl.uwaterloo.ca/csk/halt/
+
+## **Version Control**
+
+- Best git resource https://git-scm.com/book/en/v2
 
 
 
