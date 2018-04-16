@@ -43,6 +43,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 ## **Cryptography Engineering**
 
 - Cool Blog: https://www.schneier.com/
+- Quick Primer on elliptic curves https://blog.cloudflare.com/a-relatively-easy-to-understand-primer-on-elliptic-curve-cryptography/
 - Proof of fundamental theorem of arithmetic https://gowers.wordpress.com/2011/11/18/proving-the-fundamental-theorem-of-arithmetic/
 - Books:
   * "Cryptography Engineering, Design Principles and Practical Applications" [Ferguson, Schneier, Kohno]
