@@ -67,6 +67,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 ## **General**
 
 - The Halting Problem (why can't we check whether a program will run forever before executing it?) http://www.cgl.uwaterloo.ca/csk/halt/
+- How a super tiny compiler could work https://github.com/jamiebuilds/the-super-tiny-compiler
 
 ## **Version Control**
 
