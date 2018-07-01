@@ -73,5 +73,9 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 
 - Best git resource https://git-scm.com/book/en/v2
 
+## **Linux**
+
+- 101 Linux Hacks https://linux.101hacks.com/
+
 
 
