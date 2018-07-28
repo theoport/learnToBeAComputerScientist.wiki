@@ -54,6 +54,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - Intro to C++ with examples: https://www.doc.ic.ac.uk/~wjk/C++Intro/index.html
 - See the sudoku_solver, enigma_machine, chess repositories for object oriented design tasks
 - See Cpp_revision repository after finishing the above
+- Library linking with g++ https://homepages.inf.ed.ac.uk/imurray2/compnotes/library_linking.txt
 - Books: 
   * "Problem Solving with C++" [Savitch] (For beginners)
   * "Effective C++" [Meyers]
