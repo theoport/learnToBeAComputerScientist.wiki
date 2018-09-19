@@ -65,13 +65,6 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
  
   * Closures http://javascriptissexy.com/understand-javascript-closures-with-ease/
 
-## **Other**
-
-- The Halting Problem (why can't we check whether a program will run forever before executing it?) http://www.cgl.uwaterloo.ca/csk/halt/
-- How a super tiny compiler could work https://github.com/jamiebuilds/the-super-tiny-compiler
-- API design https://apiguide.readthedocs.io/en/latest/build_and_publish
-- TCP/IP addressing https://support.microsoft.com/en-us/help/164015/understanding-tcp-ip-addressing-and-subnetting-basics
-
 ## **Version Control**
 
 - Best git resource https://git-scm.com/book/en/v2
@@ -79,4 +72,11 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 ## **Linux**
 
 - 101 Linux Hacks https://linux.101hacks.com/
+
+## **Other**
+
+- The Halting Problem (why can't we check whether a program will run forever before executing it?) http://www.cgl.uwaterloo.ca/csk/halt/
+- How a super tiny compiler could work https://github.com/jamiebuilds/the-super-tiny-compiler
+- API design https://apiguide.readthedocs.io/en/latest/build_and_publish
+- TCP/IP addressing https://support.microsoft.com/en-us/help/164015/understanding-tcp-ip-addressing-and-subnetting-basics
 
