@@ -79,4 +79,4 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - How a super tiny compiler could work https://github.com/jamiebuilds/the-super-tiny-compiler
 - API design https://apiguide.readthedocs.io/en/latest/build_and_publish
 - TCP/IP addressing https://support.microsoft.com/en-us/help/164015/understanding-tcp-ip-addressing-and-subnetting-basics
-
+- SSL https://www.digicert.com/ssl/
