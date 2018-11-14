@@ -73,7 +73,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
   * https://www.springboottutorial.com/introduction-to-spring-boot-for-beginners
   * https://stormpath.com/blog/spring-boot-default-starters
   * https://stormpath.com/blog/spring-boot-dependency-injection
-    [If you are confused like I was, "@Autowired" is optional on constructor based DI since Boot 1.4. Spring will autowire the constructor arguments automatically, if it's a spring managed bean of course] 
+    [If you are confused like I was, "@Autowired" is optional on constructor based DI since Boot 1.4, Spring will autowire the constructor arguments automatically without you having to tell it anything, if it's a container managed bean of course] 
   * https://docs.spring.io/spring-boot/docs/current/reference/html/
 
 
