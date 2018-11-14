@@ -66,7 +66,14 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
   * Closures http://javascriptissexy.com/understand-javascript-closures-with-ease/
 
 ## **Java**
+
+- Java EE tutorial https://docs.oracle.com/javaee/7/tutorial/
 - Spring framework https://docs.spring.io/spring/docs/current/spring-framework-reference/
+- Spring Boot 
+  * https://www.springboottutorial.com/introduction-to-spring-boot-for-beginners
+  * https://stormpath.com/blog/spring-boot-default-starters
+  * https://stormpath.com/blog/spring-boot-dependency-injection
+  * https://docs.spring.io/spring-boot/docs/current/reference/html/
 
 
 ## **Version Control**
