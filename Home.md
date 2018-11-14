@@ -67,6 +67,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 
 ## **Java**
 
+- Well written articles on all things java https://www.javaworld.com/category/learn-java/
 - Java EE tutorial https://docs.oracle.com/javaee/7/tutorial/
 - Spring framework https://docs.spring.io/spring/docs/current/spring-framework-reference/
 - Spring Boot 
