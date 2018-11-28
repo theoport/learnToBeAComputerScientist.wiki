@@ -55,6 +55,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - See the sudoku_solver, enigma_machine, chess repositories for object oriented design tasks
 - See Cpp_revision repository after finishing the above
 - Library linking with g++ https://homepages.inf.ed.ac.uk/imurray2/compnotes/library_linking.txt
+- Forward declare vs #include http://www.cplusplus.com/forum/articles/10627/
 - Books: 
   * "Problem Solving with C++" [Savitch] (For beginners)
   * "Effective C++" [Meyers]
