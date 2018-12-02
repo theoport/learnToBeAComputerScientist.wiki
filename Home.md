@@ -87,6 +87,12 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 
 - 101 Linux Hacks https://linux.101hacks.com/
 
+## **Design Patterns**
+
+- Monads:
+  * (Not completely correct but good starting point) https://steven741.github.io/posts/2018-07-28-haskell-tutorial-1.html
+  * https://stackoverflow.com/questions/28139259/why-do-we-need-monads
+
 ## **Other**
 
 - The Halting Problem (why can't we check whether a program will run forever before executing it?) http://www.cgl.uwaterloo.ca/csk/halt/
