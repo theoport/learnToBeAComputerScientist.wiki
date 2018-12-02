@@ -90,8 +90,9 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 ## **Design Patterns**
 
 - Monads:
-  * (Not completely correct but good starting point) https://steven741.github.io/posts/2018-07-28-haskell-tutorial-1.html
-  * https://stackoverflow.com/questions/28139259/why-do-we-need-monads
+  * (Not completely correct but good starting point) Using Haskell examples https://steven741.github.io/posts/2018-07-28-haskell-tutorial-1.html
+  * Why do we need them? https://stackoverflow.com/questions/28139259/why-do-we-need-monads
+  * Using Java examples https://medium.com/@afcastano/monads-for-java-developers-part-1-the-optional-monad-aa6e797b8a6e
 
 ## **Other**
 
