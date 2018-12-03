@@ -77,7 +77,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
   * https://stormpath.com/blog/spring-boot-dependency-injection
     [If you are confused like I was, "@Autowired" is optional on constructor based DI since Boot 1.4, Spring will autowire the constructor arguments automatically without you having to tell it anything, if it's a container managed bean of course] 
   * https://docs.spring.io/spring-boot/docs/current/reference/html/
-
+- Streams https://winterbe.com/posts/2014/07/31/java8-stream-tutorial-examples/
 
 ## **Version Control**
 
