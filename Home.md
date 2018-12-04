@@ -63,7 +63,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
   * "Effective Modern C++" [Meyers]
 
 ## **JavaScript**
- 
+  * Avoiding Callback hell http://callbackhell.com/
   * Closures http://javascriptissexy.com/understand-javascript-closures-with-ease/
 
 ## **Java**
