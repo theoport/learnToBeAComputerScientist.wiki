@@ -89,6 +89,10 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 
 ## **Design Patterns**
 
+- Reactive Programming
+
+  * Amazing tutorial on streams and reactive programming https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
+
 - Monads:
   * (Not completely correct but good starting point) Using Haskell examples https://steven741.github.io/posts/2018-07-28-haskell-tutorial-1.html
   * Why do we need them? https://stackoverflow.com/questions/28139259/why-do-we-need-monads
