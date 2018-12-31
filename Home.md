@@ -105,3 +105,12 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - API design https://apiguide.readthedocs.io/en/latest/build_and_publish
 - TCP/IP addressing https://support.microsoft.com/en-us/help/164015/understanding-tcp-ip-addressing-and-subnetting-basics
 - SSL https://www.digicert.com/ssl/
+
+## **Effective Altruism**
+
+- The why and how of effective altruism https://www.ted.com/talks/peter_singer_the_why_and_how_of_effective_altruism
+- Introduction to effective altruism https://www.effectivealtruism.org/articles/introduction-to-effective-altruism/
+- How can we do the most good for the world? https://www.ted.com/talks/will_macaskill_how_can_we_do_the_most_good_for_the_world
+- Take the pledge:) https://app.effectivealtruism.org/pledge
+- How it works https://app.effectivealtruism.org/funds
+
