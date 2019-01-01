@@ -106,7 +106,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - TCP/IP addressing https://support.microsoft.com/en-us/help/164015/understanding-tcp-ip-addressing-and-subnetting-basics
 - SSL https://www.digicert.com/ssl/
 
-## **Effective Altruism**
+## **[not cs] Effective Altruism**
 
 - The why and how of effective altruism https://www.ted.com/talks/peter_singer_the_why_and_how_of_effective_altruism
 - Introduction to effective altruism https://www.effectivealtruism.org/articles/introduction-to-effective-altruism/
