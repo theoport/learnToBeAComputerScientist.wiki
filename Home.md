@@ -56,6 +56,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - See Cpp_revision repository after finishing the above
 - Library linking with g++ https://homepages.inf.ed.ac.uk/imurray2/compnotes/library_linking.txt
 - Forward declare vs #include http://www.cplusplus.com/forum/articles/10627/
+- Multiple and Virtual Inheritance https://web.archive.org/web/20160413064252/http://www.phpcompiler.org/articles/virtualinheritance.html
 - Books: 
   * "Problem Solving with C++" [Savitch] (For beginners)
   * "Effective C++" [Meyers]
