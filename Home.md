@@ -80,6 +80,10 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
   * https://docs.spring.io/spring-boot/docs/current/reference/html/
 - Streams https://winterbe.com/posts/2014/07/31/java8-stream-tutorial-examples/
 
+## **Python**
+
+- Pip (Python's package manager) and virtualenv https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/
+
 ## **Version Control**
 
 - Best git resource https://git-scm.com/book/en/v2
