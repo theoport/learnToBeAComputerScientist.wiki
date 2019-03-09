@@ -40,7 +40,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 
 - Neural networks and deep learning: http://neuralnetworksanddeeplearning.com/chap1.html (really really good introduction)
 - Books:
-  * Hands on Machine Learning with Scikit Lean and TensorFlow [Géron]
+  * "Hands on Machine Learning with Scikit Lean and TensorFlow" [Géron]
 
 ## **Cryptography Engineering**
 
