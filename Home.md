@@ -38,7 +38,9 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 
 ## **Machine Learning**
 
-- NN http://neuralnetworksanddeeplearning.com/chap1.html
+- Neural networks and deep learning: http://neuralnetworksanddeeplearning.com/chap1.html (really really good introduction)
+- Books:
+  * Hands on Machine Learning with Scikit Lean and TensorFlow [Géron]
 
 ## **Cryptography Engineering**
 
@@ -64,8 +66,11 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
   * "Effective Modern C++" [Meyers]
 
 ## **JavaScript**
-  * Avoiding Callback hell http://callbackhell.com/
-  * Closures http://javascriptissexy.com/understand-javascript-closures-with-ease/
+- Avoiding Callback hell http://callbackhell.com/
+- Closures http://javascriptissexy.com/understand-javascript-closures-with-ease/
+- Books: 
+  * "Learning JavaScript" [Brown]
+  * "JavaScript: The good parts" [Crockford]
 
 ## **Java**
 
