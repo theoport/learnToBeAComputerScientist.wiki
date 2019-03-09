@@ -115,6 +115,8 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - API design https://apiguide.readthedocs.io/en/latest/build_and_publish
 - TCP/IP addressing https://support.microsoft.com/en-us/help/164015/understanding-tcp-ip-addressing-and-subnetting-basics
 - SSL https://www.digicert.com/ssl/
+- Books:
+  * "Clean Code: A Handbook of Agile Software Craftsmanship" [Martin]
 
 ## **[not cs] Effective Altruism**
 
