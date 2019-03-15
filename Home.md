@@ -93,6 +93,12 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 
 - Pip (Python's package manager) and virtualenv https://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/
 
+## **Distributed Computing**
+
+- Intro to distributed systems http://book.mixu.net/distsys/
+- Tips for distributed systems beginners: https://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/
+- 8 fallacies of distributed computing http://www.rgoarchitects.com/Files/fallacies.pdf
+
 ## **Version Control**
 
 - Best git resource https://git-scm.com/book/en/v2
