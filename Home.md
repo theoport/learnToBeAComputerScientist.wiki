@@ -98,6 +98,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - Intro to distributed systems http://book.mixu.net/distsys/
 - Tips for distributed systems beginners: https://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/
 - 8 fallacies of distributed computing http://www.rgoarchitects.com/Files/fallacies.pdf
+- You can't sacrifice partition tolerance theorem https://codahale.com/you-cant-sacrifice-partition-tolerance/
 
 ## **Version Control**
 
