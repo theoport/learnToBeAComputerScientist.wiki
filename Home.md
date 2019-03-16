@@ -127,6 +127,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - API design https://apiguide.readthedocs.io/en/latest/build_and_publish
 - TCP/IP addressing https://support.microsoft.com/en-us/help/164015/understanding-tcp-ip-addressing-and-subnetting-basics
 - SSL https://www.digicert.com/ssl/
+- Guide to SQL transaction isolation https://begriffs.com/posts/2017-08-01-practical-guide-sql-isolation.html
 - Books:
   * "Clean Code: A Handbook of Agile Software Craftsmanship" [Martin]
 
