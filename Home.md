@@ -35,6 +35,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 ## **Databases**
 
 - SQL vs NoSQL https://blog.timescale.com/why-sql-beating-nosql-what-this-means-for-future-of-data-time-series-database-348b777b847a
+- Transaction isolation in SQL https://begriffs.com/posts/2017-08-01-practical-guide-sql-isolation.html
 
 ## **Machine Learning**
 
