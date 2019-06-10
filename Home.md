@@ -117,7 +117,7 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
   * Amazing tutorial on streams and reactive programming https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 
 - Monads:
-  * (Not completely correct but good starting point) Using Haskell examples https://steven741.github.io/posts/2018-07-28-haskell-tutorial-1.html
+  * Using Haskell examples https://steven741.github.io/posts/2018-07-28-haskell-tutorial-1.html
   * Why do we need them? https://stackoverflow.com/questions/28139259/why-do-we-need-monads
   * Using Java examples https://medium.com/@afcastano/monads-for-java-developers-part-1-the-optional-monad-aa6e797b8a6e
 
@@ -128,7 +128,6 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 - API design https://apiguide.readthedocs.io/en/latest/build_and_publish
 - TCP/IP addressing https://support.microsoft.com/en-us/help/164015/understanding-tcp-ip-addressing-and-subnetting-basics
 - SSL https://www.digicert.com/ssl/
-- Guide to SQL transaction isolation https://begriffs.com/posts/2017-08-01-practical-guide-sql-isolation.html
 - Books:
   * "Clean Code: A Handbook of Agile Software Craftsmanship" [Martin]
 
