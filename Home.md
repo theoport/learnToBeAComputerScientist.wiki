@@ -30,7 +30,9 @@ Write to theodor.port@gmx.de to add to the list or if you have any questions. As
 
 ## **Algorithms**
 
-- Cool algorithms to implement: https://www.quora.com/Which-are-the-10-algorithms-every-computer-science-student-must-implement-at-least-once-in-life
+- Nice visualisation of sorting algorithms https://www.youtube.com/watch?v=kPRA0W1kECg
+- Books:
+  * Introduction to algorithms [Cormen, Leiserson, Rivest, Stein]
 
 ## **Databases**
 
